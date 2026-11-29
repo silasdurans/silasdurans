@@ -23,9 +23,10 @@
 </picture>
 
 **I am a...**
-- CTO & Director of Software Engineering at a healthtech/deeptech startup
+- Software Developer at [Metasense](https://metasense.com.br/) (healthtech/deeptech)
 - Computer Science student at [UFMA](https://portalpadrao.ufma.br/) (Federal University of Maranhão)
-- Interested in Cloud/DevOps (AWS), Cybersecurity, and Bug Bounty
+- Interested in Applied Artificial Intelligence in Healthcare, Biomedical Digital Signal Processing, Digital Games, and Interactive Media
+- Always building, breaking, and learning something new
 
 <br>
 
