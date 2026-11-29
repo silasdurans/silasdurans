@@ -23,7 +23,7 @@
 </picture>
 
 **I am a...**
-- Software Developer at [metasense](https://themetasense.com.br/) (healthtech/deeptech)
+- Software Developer at [metasense](https://themetasense.com/) (healthtech/deeptech)
 - Computer Science student at [UFMA](https://portalpadrao.ufma.br/) (Federal University of Maranhão)
 - Interested in Applied Artificial Intelligence in Healthcare, Biomedical Digital Signal Processing, Digital Games, and Interactive Media
 
