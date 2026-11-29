@@ -26,7 +26,6 @@
 - Software Developer at [Metasense](https://metasense.com.br/) (healthtech/deeptech)
 - Computer Science student at [UFMA](https://portalpadrao.ufma.br/) (Federal University of Maranhão)
 - Interested in Applied Artificial Intelligence in Healthcare, Biomedical Digital Signal Processing, Digital Games, and Interactive Media
-- Always building, breaking, and learning something new
 
 <br>
 
